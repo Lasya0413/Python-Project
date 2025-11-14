@@ -1,0 +1,3 @@
+# Smart Home Device Simulation Requirements
+# All libraries used are built-in modules of Python.
+tkinter
